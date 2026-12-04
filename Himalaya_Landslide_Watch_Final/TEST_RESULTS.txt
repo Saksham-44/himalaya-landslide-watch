@@ -1,0 +1,34 @@
+Python compile app.py: PASS
+Python compile risk_core.py: PASS
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_category_bands (test_risk_core.TestRiskCore.test_category_bands) ... ok
+test_clean_removes_negative_missing_values (test_risk_core.TestRiskCore.test_clean_removes_negative_missing_values) ... ok
+test_empty_rainfall_fails_clearly (test_risk_core.TestRiskCore.test_empty_rainfall_fails_clearly) ... ok
+test_known_haversine_distance (test_risk_core.TestRiskCore.test_known_haversine_distance) ... ok
+test_radius_excludes_far_event (test_risk_core.TestRiskCore.test_radius_excludes_far_event) ... ok
+test_score_components_capped (test_risk_core.TestRiskCore.test_score_components_capped) ... ok
+test_score_is_bounded (test_risk_core.TestRiskCore.test_score_is_bounded) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.013s
+
+OK
+
+CSV schema and content check: True; shape=(11033, 31)
+GUI static checks:
+metric label contrast selector: True
+metric value contrast selector: True
+dark text color: True
+responsive max width: True
+sidebar styling: True
+visible dataset metrics: True
+Note: Streamlit is not installed in the build environment, so live browser/AppTest rendering was not executable here.

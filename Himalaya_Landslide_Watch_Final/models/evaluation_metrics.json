@@ -1,0 +1,67 @@
+{
+  "model": "Regularized Random Forest",
+  "features": [
+    "latitude",
+    "longitude",
+    "event_month"
+  ],
+  "validation": "5-fold GroupKFold; 2-degree geographic blocks kept together",
+  "folds": 5,
+  "samples": 3340,
+  "catalogued_events": 1670,
+  "random_background_samples": 1670,
+  "accuracy_mean": 0.6821222607165154,
+  "accuracy_std": 0.08949095615624339,
+  "precision_mean": 0.7743565122408281,
+  "precision_std": 0.03815923469292646,
+  "recall_mean": 0.5069429590890981,
+  "recall_std": 0.22208221037963513,
+  "f1_mean": 0.5917780080259206,
+  "f1_std": 0.17467097432218173,
+  "roc_auc_mean": 0.8601660178893065,
+  "roc_auc_std": 0.02414648108210059,
+  "fold_results": [
+    {
+      "fold": 1,
+      "accuracy": 0.7526080476900149,
+      "precision": 0.7483870967741936,
+      "recall": 0.725,
+      "f1": 0.7365079365079366,
+      "roc_auc": 0.83965900997151
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.6141141141141141,
+      "precision": 0.7586206896551724,
+      "recall": 0.277602523659306,
+      "f1": 0.4064665127020785,
+      "roc_auc": 0.8618450191172615
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.6810730253353204,
+      "precision": 0.7747747747747747,
+      "recall": 0.5119047619047619,
+      "f1": 0.6164874551971327,
+      "roc_auc": 0.8625666311300639
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.5754857997010463,
+      "precision": 0.75,
+      "recall": 0.2897727272727273,
+      "f1": 0.4180327868852459,
+      "roc_auc": 0.8386462216805276
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.7873303167420814,
+      "precision": 0.84,
+      "recall": 0.7304347826086957,
+      "f1": 0.7813953488372093,
+      "roc_auc": 0.8981132075471698
+    }
+  ],
+  "label_definition": "1=catalogued event; 0=random background sample",
+  "caution": "Background samples are not verified landslide-free observations. Metrics are exploratory presence-background discrimination, not real-world occurrence prediction accuracy or future hazard forecast."
+}
